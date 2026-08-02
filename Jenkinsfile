@@ -1,11 +1,6 @@
 pipeline {
     agent any
 
-    environment {
-        AWS_CREDENTIALS = credentials('aws-credentials')
-        TERRAFORM_VERSION = '1.0'
-    }
-
     stages {
         stage('Checkout') {
             steps {
