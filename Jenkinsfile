@@ -50,13 +50,6 @@ pipeline {
             }
         }
 
-        stage('Approval') {
-            steps {
-                echo 'Awaiting approval to apply changes...'
-                input message: 'Do you want to apply Terraform changes?', ok: 'Apply'
-            }
-        }
-
         stage('Terraform Apply') {
             steps {
                 echo 'Applying Terraform changes...'
